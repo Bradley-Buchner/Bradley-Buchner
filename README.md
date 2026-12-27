@@ -1,6 +1,7 @@
-👋 Hey! I'm Bradley, a UNC-Chapel Hill- and Northeastern-trained computational bioengineer interested in all things AI and biology. 
+👋 Hey! I'm Bradley, a UNC-Chapel Hill- and Northeastern-trained computational bioengineer interested in machine learning for biology. 
 
 Lately, I've been...
+- :rocket: [creating FrameFlow-Lab](https://github.com/Bradley-Buchner/frameflow_lab): a personal implementation of flow matching for protein backbone generation 
 - 🧬 [building SynergyGT](https://github.com/Bradley-Buchner/worm_synergy): a graph transformer model for predicting pairs of gene perturbations that synergistically alter lifespan in the roundworm *C. elegans*.
 - :zap: [experimenting with *biVI*](https://github.com/Bradley-Buchner/cs7170_project): a generative model for scRNA-seq data grounded in the biophysics of gene transcription.
 - 🤖 [contributing to INDRA](https://github.com/gyorilab/indra): an automated knowledge assembly system for molecular biology.
